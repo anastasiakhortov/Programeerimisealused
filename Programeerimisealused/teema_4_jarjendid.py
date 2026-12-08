@@ -266,3 +266,5 @@ while True:
 
     else:
         print("Vale valik.") 
+
+#Olen kasutanud ChatGPT abi, näiteks tõlkimiseks ja vihjed kuidas kasutada mõned muutujad või funktsioonid. Aga kirjutasin enamasti ise
