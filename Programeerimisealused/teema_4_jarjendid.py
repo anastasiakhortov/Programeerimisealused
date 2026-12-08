@@ -81,4 +81,3 @@ for arv in arvud:
         paarisarvud.append(arv)
 print("Paarisarvud:\n", paarisarvud, "kokku:", len(paarisarvud))
 print("Paarisarvud:\n", paaritud_arvud, "kokku:", len(paaritud_arvud))
-
