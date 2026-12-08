@@ -86,6 +86,7 @@ while True:
     print("9. Postiindeks")
     print("11. Sorteerimine")
     print("13. Euroopa pealinnad")
+    print("15. Võrdse pikkusega sõned")
     print("0. Lõpeta")
 
     ulesanne = input("Vali ülesanne: ")
@@ -137,7 +138,7 @@ while True:
             print("Mine merre!")
         else:
             print("Mine metsa!")
-    elif valik == "8":
+    elif ulesanne == "8":
         # 8. Nimed
         # Küsi kasutajalt viis nime.
         # Salvesta nimed loendisse ja kuva need tähestiku järjekorras.
@@ -227,6 +228,37 @@ while True:
             print(f"{i}. {linn}")
 
         print(f"Meie loendis on {len(pealinnad)} Euroopa pealinna.")
+    elif ulesanne == "15":
+        # 15. Võrdse pikkusega sõned
+
+        # Muuda kõik loendi sõned sama pikaks. Täida lühemad sõned alakriipsudega _. Järjekorda ei tohi muuta.
+
+        # Antud:
+
+        # ['tamm', 'taevas', 'elevant']
+        # ['a', 'aa', 'aaa', 'aaaa', 'aaaaa']
+        # ['qweasdqweas', 'q', 'rteww', 'ewqqqqq']
+        # Tulemus:
+
+        # ['tamm___', 'taevas_', 'elevant']
+        # ['a____', 'aa___', 'aaa__', 'aaaa_', 'aaaaa']
+        # ['qweasdqweas', 'q__________', 'rteww______', 'ewqqqqq____']
+
+        loendid = [
+            ["tamm", "taevas", "elevant"],
+            ["a", "aa", "aaa", "aaaa", "aaaaa"],
+            ["qweasdqweas", "q", "rteww", "ewqqqqq"]
+        ]
+
+        for sonad in loendid:
+            pikim = len(max(sonad, key=len))
+
+            for i in range(len(sonad)):
+                while len(sonad[i]) < pikim:
+                    sonad[i] += "_"
+
+            print(sonad)
+
     elif ulesanne == "0":
         break
 
