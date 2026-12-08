@@ -253,7 +253,7 @@ while True:
         ]
 
         for sonad in loendid:
-            pikim = len(max(sonad, key=len))
+            pikim = len(max(sonad, key=len))   #<- Kasutasin ChatGPT abi
 
             for i in range(len(sonad)):
                 while len(sonad[i]) < pikim:
