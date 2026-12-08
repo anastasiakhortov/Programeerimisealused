@@ -53,6 +53,34 @@ while True:
             print("Mine merre!")
         else:
             print("Mine metsa!")
+    elif valik == "8":
+        # 8. Nimed
+        # Küsi kasutajalt viis nime.
+        # Salvesta nimed loendisse ja kuva need tähestiku järjekorras.
+        # Kuva viimasena lisatud nimi.
+        # Lisa võimalus nimekirjas olevaid nimesid muuta.
+
+        nimed = []
+
+        for i in range(5):
+            nimi = input(f"Sisesta {i + 1}. nimi: ")
+            nimed.append(nimi)
+
+        viimane = nimed[-1]
+
+        nimed.sort()
+        print("Nimed tähestiku järjekorras:", nimed)
+        print("Viimasena lisatud nimi:", viimane)
+
+        nimi = input("Millist nime soovid muuta? ")
+
+        if nimi in nimed:
+            i = nimed.index(nimi)
+            nimed[i] = input("Sisesta uus nimi: ")
+            nimed.sort()
+            print(nimed)
+        else:
+            print("Nime ei leitud.")
     elif ulesanne == "11":
 
         # 11. Sorteerimine
