@@ -82,6 +82,8 @@
 # # print("Paarisarvud:\n", paarisarvud, "kokku:", len(paarisarvud))
 # # print("Paarisarvud:\n", paaritud_arvud, "kokku:", len(paaritud_arvud))
 
+#4.1 töö!!!
+
 while True:
     print("9. Postiindeks")
     print("11. Sorteerimine")
