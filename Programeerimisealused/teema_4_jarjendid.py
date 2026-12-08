@@ -265,4 +265,4 @@ while True:
         break
 
     else:
-        print("Vale valik.")
+        print("Vale valik.") 
